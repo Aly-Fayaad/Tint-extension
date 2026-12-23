@@ -2,6 +2,9 @@
 
 A lightweight Chrome (Manifest V3) extension that recolors any website with luminance-preserving OKLCH computed-style remapping. Themes are saved per site and applied automatically on every visit — no CSS required, zero external network requests, and zero analytics.
 
+<img width="1281" height="855" alt="image" src="https://github.com/user-attachments/assets/3116cd50-6de5-4c35-b15d-854edf2536b0" />
+
+
 ## Install & Run
 
 1. Build the extension:
