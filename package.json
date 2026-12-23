@@ -1,0 +1,22 @@
+{
+  "name": "tint-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recolor any website with luminance-preserving computed-style remapping.",
+  "type": "module",
+  "scripts": {
+    "build": "npm run typecheck && npm run icons && vite build && vite build --config vite.content.config.ts",
+    "build:pages": "vite build",
+    "build:content": "vite build --config vite.content.config.ts",
+    "icons": "node scripts/generate-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.312",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  }
+}
